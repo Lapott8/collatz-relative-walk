@@ -1,0 +1,482 @@
+{
+ "round": 17,
+ "window": "|m| <= 4096",
+ "steps": 32,
+ "example": {
+  "x": [
+   "-61/4",
+   "-61/8",
+   "-61/16"
+  ],
+  "y": [
+   "-9/4",
+   "-23/8",
+   "-61/16"
+  ],
+  "equal_at_step_2": true,
+  "equal_at_step_1": false,
+  "R_2": 9,
+  "integer_version_agrees": true
+ },
+ "cases": [
+  {
+   "n": 1,
+   "phi0": "2/3",
+   "m_in_window": 8193,
+   "at_state_1_0": 0,
+   "equal_with_R_not_1": 0,
+   "share_equal_with_R_not_1": 0.0,
+   "largest_count_per_parity_string": 0,
+   "X_at_first_equality": {},
+   "first_equality_step_min_max": null,
+   "examples": []
+  },
+  {
+   "n": 1,
+   "phi0": "3/4",
+   "m_in_window": 8193,
+   "at_state_1_0": 0,
+   "equal_with_R_not_1": 61,
+   "share_equal_with_R_not_1": 0.007445380202611986,
+   "largest_count_per_parity_string": 0,
+   "X_at_first_equality": {
+    "-2": 25,
+    "2": 36
+   },
+   "first_equality_step_min_max": [
+    23,
+    32
+   ],
+   "examples": [
+    [
+     24,
+     23,
+     2
+    ],
+    [
+     25,
+     23,
+     -2
+    ],
+    [
+     51,
+     24,
+     -2
+    ],
+    [
+     68,
+     26,
+     2
+    ],
+    [
+     69,
+     26,
+     -2
+    ],
+    [
+     88,
+     28,
+     2
+    ],
+    [
+     89,
+     28,
+     -2
+    ],
+    [
+     103,
+     25,
+     -2
+    ],
+    [
+     138,
+     27,
+     2
+    ],
+    [
+     139,
+     27,
+     -2
+    ],
+    [
+     162,
+     32,
+     2
+    ],
+    [
+     179,
+     29,
+     -2
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "phi0": "9/10",
+   "m_in_window": 8193,
+   "at_state_1_0": 0,
+   "equal_with_R_not_1": 0,
+   "share_equal_with_R_not_1": 0.0,
+   "largest_count_per_parity_string": 0,
+   "X_at_first_equality": {},
+   "first_equality_step_min_max": null,
+   "examples": []
+  },
+  {
+   "n": 3,
+   "phi0": "2/3",
+   "m_in_window": 8193,
+   "at_state_1_0": 0,
+   "equal_with_R_not_1": 0,
+   "share_equal_with_R_not_1": 0.0,
+   "largest_count_per_parity_string": 0,
+   "X_at_first_equality": {},
+   "first_equality_step_min_max": null,
+   "examples": []
+  },
+  {
+   "n": 3,
+   "phi0": "3/4",
+   "m_in_window": 8193,
+   "at_state_1_0": 0,
+   "equal_with_R_not_1": 61,
+   "share_equal_with_R_not_1": 0.007445380202611986,
+   "largest_count_per_parity_string": 0,
+   "X_at_first_equality": {
+    "-2": 29,
+    "2": 32
+   },
+   "first_equality_step_min_max": [
+    22,
+    32
+   ],
+   "examples": [
+    [
+     37,
+     22,
+     -2
+    ],
+    [
+     48,
+     24,
+     2
+    ],
+    [
+     89,
+     28,
+     -2
+    ],
+    [
+     101,
+     25,
+     -2
+    ],
+    [
+     103,
+     25,
+     -2
+    ],
+    [
+     136,
+     27,
+     2
+    ],
+    [
+     157,
+     24,
+     -2
+    ],
+    [
+     162,
+     32,
+     2
+    ],
+    [
+     176,
+     29,
+     2
+    ],
+    [
+     209,
+     26,
+     -2
+    ],
+    [
+     241,
+     31,
+     -2
+    ],
+    [
+     276,
+     28,
+     2
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "phi0": "9/10",
+   "m_in_window": 8193,
+   "at_state_1_0": 0,
+   "equal_with_R_not_1": 0,
+   "share_equal_with_R_not_1": 0.0,
+   "largest_count_per_parity_string": 0,
+   "X_at_first_equality": {},
+   "first_equality_step_min_max": null,
+   "examples": []
+  },
+  {
+   "n": 13,
+   "phi0": "2/3",
+   "m_in_window": 8193,
+   "at_state_1_0": 0,
+   "equal_with_R_not_1": 0,
+   "share_equal_with_R_not_1": 0.0,
+   "largest_count_per_parity_string": 0,
+   "X_at_first_equality": {},
+   "first_equality_step_min_max": null,
+   "examples": []
+  },
+  {
+   "n": 13,
+   "phi0": "3/4",
+   "m_in_window": 8193,
+   "at_state_1_0": 0,
+   "equal_with_R_not_1": 51,
+   "share_equal_with_R_not_1": 0.006224826071036251,
+   "largest_count_per_parity_string": 1,
+   "X_at_first_equality": {
+    "-2": 19,
+    "2": 32
+   },
+   "first_equality_step_min_max": [
+    2,
+    32
+   ],
+   "examples": [
+    [
+     -142,
+     15,
+     2
+    ],
+    [
+     -16,
+     2,
+     2
+    ],
+    [
+     115,
+     22,
+     -2
+    ],
+    [
+     152,
+     32,
+     2
+    ],
+    [
+     157,
+     24,
+     -2
+    ],
+    [
+     359,
+     30,
+     -2
+    ],
+    [
+     360,
+     30,
+     2
+    ],
+    [
+     468,
+     32,
+     2
+    ],
+    [
+     480,
+     32,
+     2
+    ],
+    [
+     541,
+     29,
+     -2
+    ],
+    [
+     544,
+     29,
+     2
+    ],
+    [
+     725,
+     31,
+     -2
+    ]
+   ]
+  },
+  {
+   "n": 13,
+   "phi0": "9/10",
+   "m_in_window": 8193,
+   "at_state_1_0": 0,
+   "equal_with_R_not_1": 0,
+   "share_equal_with_R_not_1": 0.0,
+   "largest_count_per_parity_string": 0,
+   "X_at_first_equality": {},
+   "first_equality_step_min_max": null,
+   "examples": []
+  },
+  {
+   "n": -1,
+   "phi0": "2/3",
+   "m_in_window": 8193,
+   "at_state_1_0": 0,
+   "equal_with_R_not_1": 0,
+   "share_equal_with_R_not_1": 0.0,
+   "largest_count_per_parity_string": 0,
+   "X_at_first_equality": {},
+   "first_equality_step_min_max": null,
+   "examples": []
+  },
+  {
+   "n": -1,
+   "phi0": "3/4",
+   "m_in_window": 8193,
+   "at_state_1_0": 0,
+   "equal_with_R_not_1": 61,
+   "share_equal_with_R_not_1": 0.007445380202611986,
+   "largest_count_per_parity_string": 0,
+   "X_at_first_equality": {
+    "-2": 36,
+    "2": 25
+   },
+   "first_equality_step_min_max": [
+    23,
+    32
+   ],
+   "examples": [
+    [
+     25,
+     23,
+     -2
+    ],
+    [
+     26,
+     23,
+     2
+    ],
+    [
+     52,
+     24,
+     2
+    ],
+    [
+     69,
+     26,
+     -2
+    ],
+    [
+     70,
+     26,
+     2
+    ],
+    [
+     89,
+     28,
+     -2
+    ],
+    [
+     90,
+     28,
+     2
+    ],
+    [
+     104,
+     25,
+     2
+    ],
+    [
+     139,
+     27,
+     -2
+    ],
+    [
+     140,
+     27,
+     2
+    ],
+    [
+     163,
+     32,
+     -2
+    ],
+    [
+     180,
+     29,
+     2
+    ]
+   ]
+  },
+  {
+   "n": -1,
+   "phi0": "9/10",
+   "m_in_window": 8193,
+   "at_state_1_0": 0,
+   "equal_with_R_not_1": 0,
+   "share_equal_with_R_not_1": 0.0,
+   "largest_count_per_parity_string": 0,
+   "X_at_first_equality": {},
+   "first_equality_step_min_max": null,
+   "examples": []
+  }
+ ],
+ "controls": [
+  {
+   "n": 2,
+   "phi0": "3/4",
+   "m_in_window": 8193,
+   "at_state_1_0": 2008,
+   "equal_with_R_not_1": 0,
+   "share_equal_with_R_not_1": 0.0,
+   "largest_count_per_parity_string": 0,
+   "X_at_first_equality": {},
+   "first_equality_step_min_max": null,
+   "examples": []
+  },
+  {
+   "n": 13,
+   "phi0": "1/4",
+   "m_in_window": 8193,
+   "at_state_1_0": 763,
+   "equal_with_R_not_1": 0,
+   "share_equal_with_R_not_1": 0.0,
+   "largest_count_per_parity_string": 0,
+   "X_at_first_equality": {},
+   "first_equality_step_min_max": null,
+   "examples": []
+  },
+  {
+   "n": 1,
+   "phi0": "1/4",
+   "m_in_window": 8193,
+   "at_state_1_0": 3009,
+   "equal_with_R_not_1": 0,
+   "share_equal_with_R_not_1": 0.0,
+   "largest_count_per_parity_string": 0,
+   "X_at_first_equality": {},
+   "first_equality_step_min_max": null,
+   "examples": []
+  }
+ ],
+ "checks": {
+  "P36a_example": true,
+  "P36b_never_at_1_0": true,
+  "P36b_controls_reach_1_0": true,
+  "P36c_at_most_one_per_string": true,
+  "P36d_exist_for_13_and_three_quarters": true,
+  "P36d_fewer_than_one_percent": true
+ },
+ "seconds": 1.4
+}

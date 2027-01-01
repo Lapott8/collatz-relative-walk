@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the paper."
+type: software
+title: "The relative walk of two orbits of a Collatz-type map on the Gaussian integers"
+authors:
+  - family-names: Piva
+    given-names: Giovanni
+version: "1"
+date-released: 2027-01-01
+doi: 10.5281/zenodo.25872196
+license: CC-BY-4.0
+preferred-citation:
+  type: article
+  title: "The relative walk of two orbits of a Collatz-type map on the Gaussian integers"
+  authors:
+    - family-names: Piva
+      given-names: Giovanni
+  year: 2027
+  month: 1
+  publisher:
+    name: Zenodo
+  doi: 10.5281/zenodo.25872196

@@ -1,0 +1,127 @@
+{
+ "rule": {
+  "beta": [
+   2,
+   1
+  ],
+  "multipliers": {
+   "0": [
+    1,
+    1
+   ],
+   "1": [
+    1,
+    1
+   ],
+   "2": [
+    -1,
+    -1
+   ],
+   "3": [
+    -1,
+    -1
+   ],
+   "4": [
+    1,
+    1
+   ]
+  },
+  "added": {
+   "0": [
+    0,
+    0
+   ],
+   "1": [
+    1,
+    0
+   ],
+   "2": [
+    0,
+    1
+   ],
+   "3": [
+    0,
+    -1
+   ],
+   "4": [
+    -1,
+    0
+   ]
+  }
+ },
+ "exact": {
+  "1": {
+   "merged": "185/1033",
+   "mirror": "848/1033",
+   "merged_float": 0.17909002904162633,
+   "mirror_float": 0.8209099709583737,
+   "states": 18
+  },
+  "i": {
+   "merged": "393/1033",
+   "mirror": "640/1033",
+   "merged_float": 0.38044530493707646,
+   "mirror_float": 0.6195546950629235,
+   "states": 18
+  },
+  "1+i": {
+   "merged": "555/1033",
+   "mirror": "478/1033",
+   "merged_float": 0.537270087124879,
+   "mirror_float": 0.462729912875121,
+   "states": 18
+  },
+  "2": {
+   "merged": "663/1033",
+   "mirror": "370/1033",
+   "merged_float": 0.6418199419167473,
+   "mirror_float": 0.35818005808325265,
+   "states": 19
+  }
+ },
+ "sample": {
+  "1": {
+   "N": 40000,
+   "merged": 7068,
+   "mirror": 32932,
+   "neither": 0,
+   "merged_fraction": 0.1767,
+   "mirror_fraction": 0.8233,
+   "standard_error": 0.001917138430966161,
+   "deviation_in_se": -1.2466648224363486
+  },
+  "i": {
+   "N": 40000,
+   "merged": 15260,
+   "mirror": 24740,
+   "neither": 0,
+   "merged_fraction": 0.3815,
+   "mirror_fraction": 0.6185,
+   "standard_error": 0.0024274815904987384,
+   "deviation_in_se": 0.43448117878696546
+  },
+  "1+i": {
+   "N": 40000,
+   "merged": 21451,
+   "mirror": 18549,
+   "neither": 0,
+   "merged_fraction": 0.536275,
+   "mirror_fraction": 0.463725,
+   "standard_error": 0.0024930450287033723,
+   "deviation_in_se": -0.3991452675030904
+  },
+  "2": {
+   "N": 40000,
+   "merged": 25700,
+   "mirror": 14300,
+   "neither": 0,
+   "merged_fraction": 0.6425,
+   "mirror_fraction": 0.3575,
+   "standard_error": 0.0023973271787280643,
+   "deviation_in_se": 0.28367345487380674
+  }
+ },
+ "seed": 20261231,
+ "square_side": "5**60",
+ "steps": 60
+}
